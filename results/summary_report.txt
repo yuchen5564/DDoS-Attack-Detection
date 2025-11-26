@@ -1,0 +1,59 @@
+
+================================================================================
+DDoS Detection ML Pipeline - 執行總結
+================================================================================
+
+執行時間: 2025-11-22 16:10:08
+
+【資料集資訊】
+- 總資料筆數: 1,279,463
+- 訓練集: 761,280 (59.5%)
+- 驗證集: 134,344 (10.5%)
+- 測試集: 383,839 (30.0%)
+- 特徵數量: 23
+
+【模型效能比較】
+
+Linear SVM:
+  - Accuracy:  0.9056
+  - Precision: 0.9135
+  - Recall:    0.9056
+  - F1-Score:  0.9050
+  - ROC-AUC:   0.9714
+  - Avg Latency: 0.00 ms
+
+Random Forest:
+  - Accuracy:  0.9960
+  - Precision: 0.9960
+  - Recall:    0.9960
+  - F1-Score:  0.9960
+  - ROC-AUC:   0.9997
+  - Avg Latency: 0.00 ms
+
+Shallow MLP:
+  - Accuracy:  0.9939
+  - Precision: 0.9939
+  - Recall:    0.9939
+  - F1-Score:  0.9939
+  - ROC-AUC:   0.9993
+  - Avg Latency: 0.00 ms
+
+【專案目標達成度】
+✓ 目標 F1-Score ≥ 0.90: 達成
+✓ 平均推論延遲 ≤ 50ms: 達成
+✓ 模型大小 ≤ 50MB: 達成
+
+【建議】
+最佳模型選擇:
+- 準確度優先: Random Forest
+- 延遲優先: Linear SVM
+
+【輸出檔案】
+- 模型: svm_model.pkl, rf_model.pkl, mlp_model.pkl
+- Scaler: feature_scaler.pkl
+- Label Encoder: label_encoder.pkl
+- 結果: model_comparison.csv
+- 圖表: feature_importance.png, model_comparison.png, latency_comparison.png,
+        confusion_matrices.png, roc_curves.png, model_sizes.png
+
+================================================================================
