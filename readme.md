@@ -1,2 +1,2 @@
-Dataset: https://www.kaggle.com/datasets/devendra416/ddos-datasets  
-Main Project File: ddos_ml_pipeline.ipynb
+Dataset: https://www.kaggle.com/datasets/dhoogla/cicddos2019/data  
+Main Project File: ddos_detection_ml_pipeline.ipynb
